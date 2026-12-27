@@ -1,0 +1,2 @@
+day,cycle,from_model,to_model,score_before,score_after_retest,reason,retrain_window_days
+64,30,GRU,RandomForest,43.00683888522775,19.987262972118515,two_successive_breaches,29-57
